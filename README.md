@@ -1,9 +1,7 @@
-﻿# Market & Macro Intelligence System (market-intel-system)
+# Market Intel System
 
-90-Day Forge Flagship Project (Start: 28 Des 2026) — **AI & Data Systems Builder**.
+Sistem intelijen pasar dan analisis portofolio yang menggabungkan database SQLite, simulasi Monte Carlo berbasis Python, serta AI Guardrails.
 
-## Arsitektur
-- sql/ — Skema SQLite (schema.sql) & query analisis (nalysis_queries.sql)
-- src/ — Ingestion Python (yfinance + makro), isk_engine.py (Monte Carlo VaR 95% & Max Drawdown), & i_analyst.py (LLM structured output + guardrails)
-- data/ — Penyimpanan lokal market.db (SQLite)
-- docs/ — Catatan ekonomi, ERD, & dokumentasi
+**Status:** v0.1 in progress  
+**Stack:** SQLite, Python, AI Guardrails  
+**Milestone berikutnya:** Pembuatan sql/schema.sql (PIBD Bab 4 - Mapping).
